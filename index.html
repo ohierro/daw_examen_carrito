@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>La cesta de la compra</title>
+  </head>
+  <body>
+    <!--
+      Estructura de la página de la PARTE 3. NO LA MODIFIQUES:
+      los tests cargan este mismo HTML y buscan los elementos por su id.
+    -->
+    <h1>La cesta de la compra</h1>
+
+    <form id="form-articulo">
+      <input id="producto" name="producto" placeholder="Producto" required />
+      <select id="categoria" name="categoria">
+        <option value="fruta">fruta</option>
+        <option value="lácteos">lácteos</option>
+        <option value="panadería">panadería</option>
+        <option value="limpieza">limpieza</option>
+      </select>
+      <input id="precio" name="precio" type="number" min="0.01" step="0.01" placeholder="Precio (€)" required />
+      <input id="cantidad" name="cantidad" type="number" min="1" placeholder="Unidades" required />
+      <button type="submit">Añadir a la cesta</button>
+    </form>
+
+    <section id="cesta"></section>
+
+    <p id="totales">0 productos · 0,00 €</p>
+
+    <button id="quitar-ultimo" type="button">Quitar el último</button>
+  </body>
+</html>
