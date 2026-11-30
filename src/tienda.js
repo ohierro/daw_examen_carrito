@@ -15,12 +15,19 @@
 const { pedirCesta, pedirProducto } = require('./api');
 
 /**
- * 2.1 · Devuelve una promesa que se cumple pasados `ms` milisegundos.
- * Constrúyela tú con new Promise y setTimeout.
+ * 2.1 · Recibe un array de códigos y pide al servidor la ficha de cada uno,
+ * TODAS A LA VEZ (no una detrás de otra), con Promise.all. Devuelve una
+ * promesa que se cumple con el array de fichas, en el mismo orden que los
+ * códigos. Con un array vacío, se cumple con [].
  *
- *   esperar(1000).then(() => console.log('ha pasado un segundo'));
+ *   cargarFichas(['LI-01', 'FR-01']).then((f) => console.log(f));
+ *     // [ { codigo: 'LI-01', nombre: 'Lavavajillas', ... },
+ *     //   { codigo: 'FR-01', nombre: 'Manzanas', ... } ]
+ *
+ * Cada petición tarda unos 200 ms: con tres códigos, la promesa tiene que
+ * cumplirse a los 200 ms, no a los 600.
  */
-const esperar = (ms) => {
+const cargarFichas = (codigos) => {
   // TODO
 };
 
@@ -48,4 +55,4 @@ const cargarProducto = (codigo) => {
   // TODO
 };
 
-module.exports = { esperar, cargarUnidades, cargarProducto };
+module.exports = { cargarFichas, cargarUnidades, cargarProducto };

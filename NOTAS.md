@@ -376,6 +376,21 @@ const [a, b] = await Promise.all([pedirA(), pedirB()]);
 // Se cumple cuando se cumplen todas; se rechaza si cualquiera falla.
 ```
 
+- Recibe un **array de promesas** y devuelve **una sola promesa**.
+- Se cumple con un **array de resultados en el mismo orden** que las
+  promesas, aunque terminen en otro orden.
+- Las peticiones van **a la vez**: si cada una tarda 1 s, las tres juntas
+  tardan 1 s, no 3. Con un `await` dentro de un bucle irían una detrás de
+  otra.
+- `Promise.all([])` se cumple enseguida con `[]`.
+
+```js
+const tirarDado = () => Promise.resolve(Math.ceil(Math.random() * 6));
+
+Promise.all([tirarDado(), tirarDado()])
+  .then(([d1, d2]) => console.log('Suma:', d1 + d2));
+```
+
 ---
 
 ## 7 · DOM

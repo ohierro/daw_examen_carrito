@@ -5,9 +5,9 @@
   "description": "Examen de JavaScript básico (modelo C): arrays, funciones flecha, promesas y DOM",
   "scripts": {
     "test": "jest",
-    "test:cesta": "jest cesta",
-    "test:tienda": "jest tienda",
-    "test:interfaz": "jest interfaz",
+    "test:cesta": "jest cesta --debug",
+    "test:tienda": "jest tienda --debug",
+    "test:interfaz": "jest interfaz --debug",
     "test:extra": "jest --testPathIgnorePatterns=/node_modules/ -- extra"
   },
   "jest": {

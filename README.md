@@ -127,7 +127,7 @@ funciones **devuelven promesas**:
 
 | # | Función | Qué hace |
 |---|---|---|
-| 2.1 | `esperar(ms)` | devuelve una promesa que se cumple pasados `ms` milisegundos: constrúyela con `new Promise` y `setTimeout` |
+| 2.1 | `cargarFichas(codigos)` | pide la ficha de **todos** los códigos **a la vez** (`Promise.all`) y se cumple con el array de fichas, en el mismo orden |
 | 2.2 | `cargarUnidades()` | promesa con el **número total de unidades** de la cesta guardada (suma de las cantidades, con `reduce`) |
 | 2.3 | `cargarProducto(codigo)` | promesa con la ficha del producto pedido… |
 | 2.4 | | …y si el servidor la rechaza, se cumple con `null` en vez de fallar |
