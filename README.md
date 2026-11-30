@@ -5,7 +5,7 @@ la cesta de la compra, la conversación con el servidor de la tienda y la
 página que muestra la cesta. Cada parte tiene sus tests, así que **sabrás tu
 nota de tests antes de entregar**.
 
-- **Duración:** 1 hora.
+- **Duración:** 2h30m.
 - **Sin conexión a internet.** Puedes usar los apuntes que tengas en papel o
   en tu equipo si el profesor lo permite.
 - **Material:** este proyecto. Sólo se tocan los tres ficheros de `src/` que
@@ -98,7 +98,7 @@ antes de empezar la parte 3: son de las más cortas.
 
 Orden recomendado: parte 1 → parte 2 → parte 3. El tiempo es orientativo.
 
-### Parte 1 · Datos — `src/cesta.js` (4 puntos, ~20 min)
+### Parte 1 · Datos — `src/cesta.js` (4 puntos, ~1h min)
 
 Funciones sobre un array de artículos. **Todas se escriben como funciones
 flecha**, cada una con el método que se indica.
@@ -114,7 +114,7 @@ flecha**, cada una con el método que se indica.
 | 1.7 | `importeTotal(cesta)` | suma de precio × cantidad de cada artículo (0 si está vacía) | `reduce` |
 | 1.8 | `gastoPorCategoria(cesta)` | `{ fruta: 12, lácteos: 10.75 }` | `for...of` o `forEach` |
 
-### Parte 2 · Promesas — `src/tienda.js` (2 puntos, ~15 min)
+### Parte 2 · Promesas — `src/tienda.js` (2 puntos, ~45m min)
 
 `src/api.js` imita el servidor de la tienda, que tarda en contestar. Sus
 funciones **devuelven promesas**:
@@ -134,7 +134,7 @@ funciones **devuelven promesas**:
 
 Puedes usar `.then()`/`.catch()` o `async`/`await`.
 
-### Parte 3 · DOM — `src/interfaz.js` (3,5 puntos, ~25 min)
+### Parte 3 · DOM — `src/interfaz.js` (3,5 puntos, ~45 min)
 
 Abre `index.html` para ver los elementos de la página y sus `id`. Los tests
 cargan ese mismo HTML en un navegador simulado (jsdom), así que `document`
